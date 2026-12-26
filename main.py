@@ -6,7 +6,7 @@ Writes one plain-text prediction line to /output/entry.txt.
 from pathlib import Path
 
 ENTRY = (
-    "In 2030, elevators will sense a bad day and pause one floor early, "
+    "In 2030, your elevator will sense a bad day and pause one floor early, "
     "giving you thirty private seconds to finish crying before the doors open."
 )
 
